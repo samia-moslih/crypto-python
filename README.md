@@ -36,7 +36,7 @@ La sécurité repose aussi sur le logarithme discret.
 Python 3.8 ou plus récent.
 
 ```bash
-git clone https://github.com/smoslih0980/crypto-python.git
+git clone https://github.com/samia-moslih/crypto-python.git
 cd crypto-python
 
 python vigenere.py
